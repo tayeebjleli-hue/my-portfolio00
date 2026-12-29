@@ -1,0 +1,1095 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#030807">
+  <meta name="description" content="Mohamed Tayeb Jleli — Aspiring Data Engineer, Web Developer and Technology Enthusiast.">
+  <title>MOHAMED TAYEB JLELI | DIGITAL IDENTITY</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="intro-active">
+
+  <canvas id="matrixCanvas"></canvas>
+  <div class="background-grid"></div>
+  <div class="scanlines"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="custom-cursor" id="customCursor"></div>
+
+  <!-- =====================================
+       CINEMATIC HACKER INTRO
+  ====================================== -->
+  <section class="intro-screen" id="introScreen">
+
+    <!-- CINEMATIC ATMOSPHERE -->
+    <div class="intro-atmosphere">
+      <div class="intro-light intro-light-one"></div>
+      <div class="intro-light intro-light-two"></div>
+      <div class="intro-vignette"></div>
+      <div class="intro-noise"></div>
+      <div class="intro-film-grain"></div>
+    </div>
+
+    <!-- DIGITAL BACKGROUND -->
+    <div class="intro-code-field" aria-hidden="true">
+      <div class="code-column code-column-one">
+        <span>01001010</span>
+        <span>ACCESS_GRANTED</span>
+        <span>0x7A91F2</span>
+        <span>ENCRYPTION_ACTIVE</span>
+        <span>11001001</span>
+        <span>IDENTITY_CHECK</span>
+        <span>0x00F5A0</span>
+      </div>
+
+      <div class="code-column code-column-two">
+        <span>10110101</span>
+        <span>ROOT_ACCESS</span>
+        <span>0xA91C7F</span>
+        <span>DATA_STREAM</span>
+        <span>01100110</span>
+        <span>SECURE_NODE</span>
+        <span>0x91FF20</span>
+      </div>
+
+      <div class="code-column code-column-three">
+        <span>01010101</span>
+        <span>SYSTEM_READY</span>
+        <span>0xF012AB</span>
+        <span>PROTOCOL_TJ</span>
+        <span>11010010</span>
+        <span>AUTH_REQUIRED</span>
+        <span>0x00A1FF</span>
+      </div>
+
+      <div class="code-column code-column-four">
+        <span>10101010</span>
+        <span>DATA_CORE</span>
+        <span>0x77A901</span>
+        <span>FIREWALL_ON</span>
+        <span>00110101</span>
+        <span>NETWORK_SYNC</span>
+        <span>0xFF0012</span>
+      </div>
+    </div>
+
+    <!-- HUD CORNERS -->
+    <div class="intro-corner corner-tl"></div>
+    <div class="intro-corner corner-tr"></div>
+    <div class="intro-corner corner-bl"></div>
+    <div class="intro-corner corner-br"></div>
+
+    <!-- FRAME DETAILS -->
+    <div class="intro-frame-line intro-frame-top"></div>
+    <div class="intro-frame-line intro-frame-bottom"></div>
+    <div class="intro-frame-line intro-frame-left"></div>
+    <div class="intro-frame-line intro-frame-right"></div>
+
+    <!-- TOP HUD -->
+    <div class="intro-topline">
+      <span class="hud-brand">
+        <i class="hud-square"></i>
+        JLELI SYSTEMS
+      </span>
+
+      <span class="hud-connection">
+        <span class="status-dot"></span>
+        SECURE CONNECTION
+      </span>
+
+      <span class="hud-version">SYSTEM V.ULTIMATE</span>
+    </div>
+
+    <!-- SIDE INFORMATION -->
+    <div class="intro-side-info intro-side-left">
+      <span>01</span>
+      <span class="side-line"></span>
+      <span>IDENTITY</span>
+    </div>
+
+    <div class="intro-side-info intro-side-right">
+      <span>SECURITY LEVEL</span>
+      <span class="side-line"></span>
+      <span>MAXIMUM</span>
+    </div>
+
+    <!-- MAIN CINEMATIC CONTENT -->
+    <div class="intro-content">
+
+      <div class="intro-eyebrow">
+        <span class="status-dot"></span>
+        DIGITAL IDENTITY PROTOCOL
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-code">TJ_001</span>
+      </div>
+
+      <!-- 3D IDENTITY EMBLEM -->
+      <div class="intro-emblem">
+
+        <div class="emblem-orbit orbit-a"></div>
+        <div class="emblem-orbit orbit-b"></div>
+
+        <div class="emblem-ring ring-one"></div>
+        <div class="emblem-ring ring-two"></div>
+        <div class="emblem-ring ring-three"></div>
+
+        <div class="emblem-core">
+          <span>TJ</span>
+        </div>
+
+        <div class="emblem-cross horizontal"></div>
+        <div class="emblem-cross vertical"></div>
+
+        <div class="emblem-target target-one"></div>
+        <div class="emblem-target target-two"></div>
+
+      </div>
+
+      <!-- IDENTITY -->
+      <div class="intro-identity">
+
+        <p class="intro-small">
+          WELCOME TO THE DIGITAL WORLD OF
+        </p>
+
+        <h1 class="intro-name">
+          TAYEB<span>.</span>
+        </h1>
+
+        <p class="intro-subtitle">
+          DATA <span>•</span> CODE <span>•</span> INNOVATION
+        </p>
+
+        <div class="intro-identity-line">
+          <span>MOHAMED TAYEB JLELI</span>
+          <span class="identity-separator">/</span>
+          <span>DIGITAL IDENTITY</span>
+        </div>
+
+      </div>
+
+      <!-- TERMINAL -->
+      <div class="terminal-window">
+
+        <div class="terminal-heading">
+
+          <div class="terminal-lights">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <span>identity_check.exe</span>
+
+          <span class="terminal-secure">
+            <i class="status-dot"></i>
+            SECURE
+          </span>
+
+        </div>
+
+        <div class="terminal-body">
+
+          <p>
+            <span class="terminal-prompt">root@jleli:~$</span>
+            initialize_identity
+          </p>
+
+          <p id="introTerminalText">
+            Loading identity protocol...
+          </p>
+
+          <p class="terminal-status" id="securityStatus">
+            AWAITING AUTHORIZATION
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- SYSTEM PROGRESS -->
+      <div class="intro-progress">
+
+        <div class="progress-info">
+          <span>SYSTEM INITIALIZATION</span>
+          <span id="progressPercent">0%</span>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+      </div>
+
+      <!-- ACCESS BUTTON -->
+      <button class="initialize-btn" id="initializeBtn">
+
+        <span class="btn-icon">◈</span>
+
+        <span class="btn-text">
+          INITIALIZE ACCESS
+        </span>
+
+        <span class="btn-arrow">↗</span>
+
+      </button>
+
+      <!-- SKIP -->
+      <button class="skip-intro" id="skipIntro">
+        SKIP INTRODUCTION
+        <span>→</span>
+      </button>
+
+    </div>
+
+    <!-- BOTTOM HUD -->
+    <div class="intro-bottomline">
+
+      <span>
+        <i class="hud-square"></i>
+        ENCRYPTED SESSION
+      </span>
+
+      <span>
+        MOHAMED TAYEB JLELI ©
+        <span id="introYear"></span>
+      </span>
+
+      <span>
+        <i class="status-dot"></i>
+        V.ULTIMATE
+      </span>
+
+    </div>
+
+    <!-- CINEMATIC SCANNER -->
+    <div class="intro-scan-beam"></div>
+
+    <!-- ACCESS TRANSITION FLASH -->
+    <div class="intro-access-flash"></div>
+
+  </section>
+
+
+  <!-- =====================================
+       MAIN PORTFOLIO
+  ====================================== -->
+  <div class="portfolio hidden" id="portfolio">
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+      <a href="#home" class="brand">
+        <span class="brand-symbol">TJ</span>
+        <span class="brand-name">TAYEB<span>.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a class="nav-link active" href="#home">HOME</a>
+        <a class="nav-link" href="#about">ABOUT</a>
+        <a class="nav-link" href="#skills">SKILLS</a>
+        <a class="nav-link" href="#education">EDUCATION</a>
+        <a class="nav-link" href="#projects">PROJECTS</a>
+        <a class="nav-link" href="#contact">CONTACT</a>
+      </nav>
+
+      <div class="nav-actions">
+
+        <button class="sound-toggle" id="soundToggle" aria-label="Turn sound off" title="Sound ON">
+          <span id="soundIcon">♫</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </header>
+
+
+    <main>
+
+      <!-- HERO -->
+      <section class="hero section" id="home">
+
+        <div class="hero-content">
+
+          <div class="hero-status reveal">
+            <span class="status-dot"></span>
+            AVAILABLE FOR OPPORTUNITIES
+          </div>
+
+          <p class="hero-pretitle reveal">
+            HELLO, I'M
+          </p>
+
+          <h1 class="hero-title reveal">
+            MOHAMED<br>
+            <span>TAYEB JLELI</span><i>.</i>
+          </h1>
+
+          <div class="hero-role reveal">
+            <span class="role-bracket">[</span>
+            <span id="typingText">Aspiring Data Engineer</span>
+            <span class="typing-cursor">_</span>
+            <span class="role-bracket">]</span>
+          </div>
+
+          <p class="hero-description reveal">
+            Building digital experiences, exploring data and transforming
+            ideas into technology. Passionate about software, AI and
+            the future of data engineering.
+          </p>
+
+          <div class="hero-buttons reveal">
+            <a href="#projects" class="primary-btn">
+              EXPLORE PROJECTS <span>↗</span>
+            </a>
+
+            <a href="assets/Tayeb-CV.pdf" class="secondary-btn" target="_blank" rel="noopener">
+              DOWNLOAD CV <span>↓</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal">
+            <a href="https://www.linkedin.com/in/jleli-tayeeb-59555b380/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://www.instagram.com/moham_ed1jleli/" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+            <a href="https://www.facebook.com/profile.php?id=61592860439429" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+            <a href="https://wa.me/21627351658" target="_blank" rel="noopener" aria-label="WhatsApp">wa</a>
+            <a href="mailto:tayeebjleli@gmail.com" aria-label="Email">✉</a>
+          </div>
+
+        </div>
+
+
+        <!-- HERO VISUAL -->
+        <div class="hero-visual">
+
+          <div class="visual-top-label">
+            <span>FIG. 001</span>
+            <span>DATA CORE</span>
+          </div>
+
+          <div class="data-sphere-wrap">
+
+            <canvas id="dataSphere" aria-label="Animated 3D data network sphere"></canvas>
+
+            <div class="tech-universe" id="techUniverse" aria-label="Interactive technology network">
+
+              <span class="tech-node" data-tech="PYTHON">PYTHON</span>
+              <span class="tech-node" data-tech="SQL">SQL</span>
+              <span class="tech-node" data-tech="JAVASCRIPT">JAVASCRIPT</span>
+              <span class="tech-node" data-tech="NODE.JS">NODE.JS</span>
+              <span class="tech-node" data-tech="AI">AI</span>
+              <span class="tech-node" data-tech="MONGODB">MONGODB</span>
+              <span class="tech-node" data-tech="DATA ENGINEERING">DATA ENGINEERING</span>
+              <span class="tech-node" data-tech="GIT">GIT</span>
+
+            </div>
+
+            <div class="sphere-label sphere-label-top">
+              <span class="status-dot"></span>
+              LIVE DATA NETWORK
+            </div>
+
+            <div class="sphere-label sphere-label-bottom">
+              <span>DATA STREAM</span>
+              <strong>01 / ACTIVE</strong>
+            </div>
+
+            <div class="sphere-stat sphere-stat-one">
+              <span>01 / FIELD</span>
+              <strong>DATA</strong>
+              <small>EXPLORATION</small>
+            </div>
+
+            <div class="sphere-stat sphere-stat-two">
+              <span>02 / FIELD</span>
+              <strong>ARTIFICIAL AI</strong>
+              <small>INTELLIGENCE</small>
+            </div>
+
+          </div>
+
+
+          <!-- PROFILE CARD -->
+          <div class="profile-card" id="profileCard">
+
+            <div class="profile-card-top">
+              <span>IDENTITY CARD</span>
+
+              <span class="profile-card-status">
+                <i class="status-dot"></i>
+                VERIFIED
+              </span>
+            </div>
+
+            <div class="profile-image-wrap">
+
+              <div class="profile-image-frame">
+                <img src="images/tayeb.jpg" alt="Mohamed Tayeb Jleli" class="profile-image">
+              </div>
+
+              <div class="profile-image-scan"></div>
+
+              <span class="image-corner image-corner-a"></span>
+              <span class="image-corner image-corner-b"></span>
+
+            </div>
+
+            <div class="profile-card-info">
+              <span class="profile-id">USER ID: TJ-2026</span>
+              <h2>MOHAMED TAYEB JLELI</h2>
+              <p>ASPIRING DATA ENGINEER</p>
+            </div>
+
+            <div class="profile-card-bottom">
+              <span>TN / TUNISIA</span>
+              <span>ACCESS LEVEL 01</span>
+            </div>
+
+          </div>
+
+          <div class="visual-coordinate coordinate-one">36°48' N</div>
+          <div class="visual-coordinate coordinate-two">10°10' E</div>
+
+        </div>
+
+
+        <div class="hero-bottom">
+          <span>SCROLL TO EXPLORE</span>
+          <div class="scroll-line"><span></span></div>
+          <span>01 — 06</span>
+        </div>
+
+      </section>
+
+
+      <!-- ABOUT -->
+      <section class="section about-section" id="about">
+
+        <div class="section-heading reveal">
+          <span class="section-index">01 / WHO AM I</span>
+          <h2>ABOUT <span>ME</span></h2>
+          <p>A brief introduction to my world.</p>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-main reveal">
+
+            <div class="about-tag">
+              <span class="status-dot"></span>
+              PERSONAL PROFILE
+            </div>
+
+            <h3>
+              Curious mind.<br>
+              <span>Creative builder.</span>
+            </h3>
+
+            <p>
+              I'm Mohamed Tayeb Jleli, a second-year preparatory student
+              in Mathematics and Physics, with a strong interest in
+              computer science, data engineering and software development.
+            </p>
+
+            <p>
+              I enjoy learning by building real projects, experimenting
+              with modern technologies and finding creative solutions
+              to technical challenges.
+            </p>
+
+            <a href="assets/Tayeb-CV.pdf" class="text-link" target="_blank" rel="noopener">
+              VIEW MY CV <span>↗</span>
+            </a>
+
+          </div>
+
+
+          <div class="about-terminal reveal">
+
+            <div class="terminal-heading">
+
+              <div class="terminal-lights">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <span>about_tayeb.sh</span>
+
+            </div>
+
+            <div class="about-terminal-body">
+
+              <p><span class="code-green">const</span> developer = {</p>
+              <p class="code-indent">name: <span class="code-yellow">"Tayeb Jleli"</span>,</p>
+              <p class="code-indent">role: <span class="code-yellow">"Aspiring Data Engineer"</span>,</p>
+              <p class="code-indent">location: <span class="code-yellow">"Tunisia"</span>,</p>
+              <p class="code-indent">focus: <span class="code-yellow">"Data & Software"</span>,</p>
+              <p class="code-indent">mindset: <span class="code-yellow">"Always learning"</span></p>
+              <p>};</p>
+              <p class="terminal-output">▶ Profile loaded successfully.</p>
+              <span class="terminal-blink">_</span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="about-facts">
+
+          <div class="fact-card reveal">
+            <span class="fact-number">01</span>
+            <strong>LEARNING</strong>
+            <p>Always improving my technical skills.</p>
+          </div>
+
+          <div class="fact-card reveal">
+            <span class="fact-number">02</span>
+            <strong>BUILDING</strong>
+            <p>Turning ideas into practical projects.</p>
+          </div>
+
+          <div class="fact-card reveal">
+            <span class="fact-number">03</span>
+            <strong>EXPLORING</strong>
+            <p>Discovering data, AI and new technologies.</p>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- SKILLS -->
+      <section class="section skills-section" id="skills">
+
+        <div class="section-heading reveal">
+          <span class="section-index">02 / MY TOOLKIT</span>
+          <h2>TECHNICAL <span>SKILLS</span></h2>
+          <p>Technologies and tools I work with and explore.</p>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card reveal">
+            <div class="skill-card-icon">⌘</div>
+            <span class="skill-category">01 / PROGRAMMING</span>
+            <h3>Programming</h3>
+            <div class="skill-tags">
+              <span>C</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-icon">◇</div>
+            <span class="skill-category">02 / WEB DEVELOPMENT</span>
+            <h3>Web Development</h3>
+            <div class="skill-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-icon">▤</div>
+            <span class="skill-category">03 / DATABASES</span>
+            <h3>Databases</h3>
+            <div class="skill-tags">
+              <span>MongoDB</span>
+              <span>MySQL</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-icon">◎</div>
+            <span class="skill-category">04 / AI & APIS</span>
+            <h3>AI & Integration</h3>
+            <div class="skill-tags">
+              <span>Gemini API</span>
+              <span>OpenAI API</span>
+              <span>REST APIs</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-icon">⌁</div>
+            <span class="skill-category">05 / DEVELOPMENT TOOLS</span>
+            <h3>Tools & Workflow</h3>
+            <div class="skill-tags">
+              <span>VS Code</span>
+              <span>Git</span>
+              <span>npm</span>
+              <span>Vite</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-icon">▣</div>
+            <span class="skill-category">06 / MOBILE & OFFICE</span>
+            <h3>Other Tools</h3>
+            <div class="skill-tags">
+              <span>Capacitor</span>
+              <span>Microsoft Office</span>
+            </div>
+          </article>
+
+        </div>
+
+
+        <!-- LANGUAGES -->
+        <div class="languages-panel reveal">
+
+          <div class="languages-title">
+            <span class="section-index">LANGUAGE MODULE</span>
+            <h3>LANGUAGES</h3>
+          </div>
+
+          <div class="language-item">
+            <div>
+              <strong>Arabic</strong>
+              <span>NATIVE</span>
+            </div>
+            <div class="language-track">
+              <span style="width:100%"></span>
+            </div>
+          </div>
+
+          <div class="language-item">
+            <div>
+              <strong>French</strong>
+              <span>INTERMEDIATE</span>
+            </div>
+            <div class="language-track">
+              <span style="width:65%"></span>
+            </div>
+          </div>
+
+          <div class="language-item">
+            <div>
+              <strong>English</strong>
+              <span>INTERMEDIATE</span>
+            </div>
+            <div class="language-track">
+              <span style="width:65%"></span>
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- EDUCATION -->
+      <section class="section education-section" id="education">
+
+        <div class="section-heading reveal">
+          <span class="section-index">03 / MY JOURNEY</span>
+          <h2>EDUCA<span>TION</span></h2>
+          <p>The academic path behind my ambitions.</p>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+
+            <div class="timeline-marker"></div>
+
+            <div class="timeline-date">
+              2025 — PRESENT
+            </div>
+
+            <div class="timeline-card">
+
+              <span class="timeline-type">
+                ENGINEERING PREPARATORY CYCLE
+              </span>
+
+              <h3>Mathematics & Physics (MP)</h3>
+
+              <p>Second-year preparatory student.</p>
+
+              <span class="timeline-place">
+                MIT Polytech Tunisia
+              </span>
+
+            </div>
+
+          </div>
+
+
+          <div class="timeline-item reveal">
+
+            <div class="timeline-marker"></div>
+
+            <div class="timeline-date">
+              PREVIOUS STUDIES
+            </div>
+
+            <div class="timeline-card">
+
+              <span class="timeline-type">
+                BACCALAUREATE
+              </span>
+
+              <h3>Technical Baccalaureate</h3>
+
+              <p>
+                Completed secondary education with a technical background.
+              </p>
+
+              <span class="timeline-place">
+                Tunisia
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- PROJECTS -->
+      <section class="section projects-section" id="projects">
+
+        <div class="section-heading reveal">
+          <span class="section-index">04 / SELECTED WORK</span>
+          <h2>MY <span>PROJECTS</span></h2>
+          <p>Ideas, experiments and applications built through learning.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card project-featured reveal">
+
+            <div class="project-visual fasserli-visual">
+
+              <div class="project-visual-grid"></div>
+
+              <span class="project-code">PROJECT_001</span>
+
+              <div class="fasserli-logo">
+                F<span>.</span>
+              </div>
+
+              <div class="fasserli-arabic">
+                فسّرلي
+              </div>
+
+              <span class="project-visual-caption">
+                LEARN • UNDERSTAND • SUCCEED
+              </span>
+
+            </div>
+
+            <div class="project-info">
+
+              <div class="project-meta">
+                <span>EDTECH / AI</span>
+                <span>01</span>
+              </div>
+
+              <h3>FASSERLI.TN</h3>
+
+              <p>
+                An educational platform concept designed to help Tunisian
+                learners understand lessons with accessible explanations
+                and AI-powered assistance.
+              </p>
+
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Node.js</span>
+                <span>Gemini API</span>
+              </div>
+
+              <span class="project-status">
+                <i class="status-dot"></i>
+                IN DEVELOPMENT
+              </span>
+
+            </div>
+
+          </article>
+
+
+          <article class="project-card reveal">
+
+            <div class="project-visual games-visual">
+
+              <div class="project-visual-grid"></div>
+
+              <span class="project-code">PROJECT_002</span>
+
+              <div class="game-symbol">▦</div>
+
+              <div class="game-visual-title">
+                JLELI<br>PROJECTS
+              </div>
+
+              <span class="project-visual-caption">
+                GAMES • WEB • EXPERIMENTS
+              </span>
+
+            </div>
+
+            <div class="project-info">
+
+              <div class="project-meta">
+                <span>GAMES / WEB</span>
+                <span>02</span>
+              </div>
+
+              <h3>JLELI PROJECTS</h3>
+
+              <p>
+                A collection of interactive web experiments and games,
+                including puzzle and quiz concepts.
+              </p>
+
+              <div class="project-tech">
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Vite</span>
+                <span>Capacitor</span>
+              </div>
+
+              <span class="project-status">
+                <i class="status-dot"></i>
+                EXPERIMENTAL
+              </span>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- CONTACT -->
+      <section class="section contact-section" id="contact">
+
+        <div class="section-heading reveal">
+          <span class="section-index">05 / ESTABLISH CONNECTION</span>
+          <h2>LET'S <span>CONNECT</span></h2>
+          <p>Have an idea, opportunity or project? Let's talk.</p>
+        </div>
+
+        <div class="contact-terminal reveal">
+
+          <div class="terminal-heading">
+
+            <div class="terminal-lights">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <span>contact_protocol.exe</span>
+
+            <span class="terminal-secure">ONLINE</span>
+
+          </div>
+
+
+          <div class="contact-terminal-content">
+
+            <p class="contact-command">
+              <span>root@jleli:~$</span>
+              ./connect_with_tayeb
+            </p>
+
+            <h3>
+              OPEN A NEW <span>CONNECTION.</span>
+            </h3>
+
+            <p class="contact-description">
+              I'm always interested in connecting with people,
+              discovering opportunities and learning new things.
+            </p>
+
+
+            <div class="contact-links">
+
+              <a href="https://wa.me/21627351658" target="_blank" rel="noopener">
+                <span class="contact-link-icon">◉</span>
+                <span>
+                  <small>WHATSAPP</small>
+                  <strong>Send a message</strong>
+                </span>
+                <span class="contact-arrow">↗</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/jleli-tayeeb-59555b380/" target="_blank" rel="noopener">
+                <span class="contact-link-icon">in</span>
+                <span>
+                  <small>LINKEDIN</small>
+                  <strong>Professional network</strong>
+                </span>
+                <span class="contact-arrow">↗</span>
+              </a>
+
+              <a href="https://www.instagram.com/moham_ed1jleli/" target="_blank" rel="noopener">
+                <span class="contact-link-icon">◎</span>
+                <span>
+                  <small>INSTAGRAM</small>
+                  <strong>Follow my journey</strong>
+                </span>
+                <span class="contact-arrow">↗</span>
+              </a>
+
+              <a href="https://www.facebook.com/profile.php?id=61592860439429" target="_blank" rel="noopener">
+                <span class="contact-link-icon">f</span>
+                <span>
+                  <small>FACEBOOK</small>
+                  <strong>Connect with me</strong>
+                </span>
+                <span class="contact-arrow">↗</span>
+              </a>
+
+              <a href="mailto:tayeebjleli@gmail.com">
+                <span class="contact-link-icon">✉</span>
+                <span>
+                  <small>EMAIL</small>
+                  <strong>tayeebjleli@gmail.com</strong>
+                </span>
+                <span class="contact-arrow">↗</span>
+              </a>
+
+            </div>
+
+
+            <div class="contact-terminal-footer">
+
+              <span>
+                <i class="status-dot"></i>
+                CONNECTION READY
+              </span>
+
+              <span>LOCATION: TUNISIA</span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+      <a href="#home" class="footer-brand">
+        TJ<span>.</span>
+      </a>
+
+      <p>
+        DESIGNED & BUILT BY
+        <strong>MOHAMED TAYEB JLELI</strong>
+      </p>
+
+      <span>
+        © <span id="currentYear"></span>
+        ALL SYSTEMS ONLINE
+      </span>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      ↑
+    </button>
+
+
+    <!-- COMMAND PALETTE -->
+    <div class="command-overlay" id="commandOverlay">
+
+      <div class="command-box">
+
+        <div class="command-heading">
+          <span>◈ QUICK NAVIGATION</span>
+          <button id="closeCommand" aria-label="Close">×</button>
+        </div>
+
+        <div class="command-search">
+          <span>⌕</span>
+          <input
+            id="commandInput"
+            type="text"
+            placeholder="Search a section..."
+            autocomplete="off"
+          >
+          <kbd>ESC</kbd>
+        </div>
+
+        <div class="command-options" id="commandOptions">
+
+          <button data-target="home">
+            <span>⌂</span> Home <kbd>01</kbd>
+          </button>
+
+          <button data-target="about">
+            <span>◉</span> About <kbd>02</kbd>
+          </button>
+
+          <button data-target="skills">
+            <span>⌘</span> Skills <kbd>03</kbd>
+          </button>
+
+          <button data-target="education">
+            <span>▤</span> Education <kbd>04</kbd>
+          </button>
+
+          <button data-target="projects">
+            <span>◇</span> Projects <kbd>05</kbd>
+          </button>
+
+          <button data-target="contact">
+            <span>↗</span> Contact <kbd>06</kbd>
+          </button>
+
+        </div>
+
+        <div class="command-footer">
+          <span>JLELI COMMAND SYSTEM</span>
+          <span>CTRL + K TO OPEN</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
